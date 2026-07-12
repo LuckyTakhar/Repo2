@@ -3,7 +3,9 @@ public class newjavafile {
         //what are the thins you learn so far lets practise
         int a = 93;
         double d = 283;
-        float f = 123f;
+        float f = 123;
+        System.out.println("let add some files");
+        // this are comments just checking does they also works
         System.out.println(a);
     }
 }
